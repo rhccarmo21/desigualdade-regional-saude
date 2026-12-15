@@ -1,120 +1,51 @@
 # Regional Health Inequality
 
-## Project overview
+**Desigualdade regional em saúde**
 
-Regional disparities in Brazilian health access.
+Roberto Cunha · Data Science & Applied Research
 
-## Research or development question
+[English](#english) · [Português](#português) · [Portfolio / Portfólio](https://github.com/rhccarmo21)
+
+---
+
+## English
+
+> **Project status:** Documented scope · implementation and reproduction pending verification.
+
+### Research or development question
 
 How uneven is access to health services?
 
-## Objectives and proposed methodology
+### Proposed analytical approach
 
 Compare SUS and DATASUS indicators with population denominators and regional coverage checks.
 
-## Data and evidence
+### Evidence and reproducibility
 
-Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
+Before reporting findings, document the exact data sources, versions, definitions, access conditions and transformations. Confirm the actual repository contents, dependencies and execution commands against the selected revision; record validation results and limitations. This README does not certify implementation, execution or scientific results.
 
-## Repository structure
+### Authorship and reuse
 
-The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
-
-## Reproducibility and limitations
-
-Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
-
-## Project status
-
-Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
-
-## Licensing
-
-Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+Documentation refined with AI assistance for Roberto Cunha's portfolio. Consult the applicable repository license and third-party terms; this document grants no additional rights. Earlier documentation is preserved in the Git history. Historical claims and commands have not been independently verified.
 
 ---
 
-## Historical project documentation
+## Português
 
-The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+> **Situação do projeto:** Escopo documentado · implementação e reprodução pendentes de verificação.
 
-# 📊 Desigualdade Regional em Saúde
+### Pergunta de pesquisa ou desenvolvimento
 
-Estudo de disparidades no acesso à saúde entre regiões brasileiras com dados do SUS e DATASUS.
+Quão desigual é o acesso aos serviços de saúde?
 
----
+### Abordagem analítica proposta
 
-## 🎯 Objetivo
+Comparar indicadores do SUS e DATASUS com denominadores populacionais e verificações de cobertura regional.
 
-Este projeto busca analisar as desigualdades regionais no acesso aos serviços de saúde no Brasil. Por meio da exploração de dados, pretende-se:
+### Evidências e reprodutibilidade
 
-- Identificar disparidades entre regiões e municípios;
-- Avaliar a cobertura e qualidade dos serviços de saúde;
-- Apoiar políticas públicas para redução das desigualdades.
+Antes de apresentar resultados, documentar as fontes exatas, versões, definições, condições de acesso e transformações dos dados. Confirmar o conteúdo efetivo do repositório, as dependências e os comandos de execução na revisão selecionada; registrar resultados de validação e limitações. Este README não certifica implementação, execução ou resultados científicos.
 
----
+### Autoria e reutilização
 
-## 🧰 Tecnologias e Ferramentas
-
-- Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly)  
-- Jupyter Notebooks  
-- Git e GitHub  
-- Dados abertos do SUS e DATASUS  
-
----
-
-## 📁 Estrutura do Projeto
-
-desigualdade-regional-saude/
-├── data/ # Dados brutos e processados
-
-├── notebooks/ # Jupyter Notebooks com análises
-
-├── src/ # Scripts auxiliares e funções
-
-├── preprocessing/ # Pré-processamento e limpeza de dados
-
-├── outputs/ # Gráficos, tabelas e resultados
-
-├── analise/ # Relatórios e interpretações
-
-├── docs/ # Documentação complementar
-
-├── tests/ # Testes do código
-
-├── README.md # Este arquivo
-
-├── requirements.txt # Dependências do projeto
-
-├── .gitignore # Arquivos a serem ignorados pelo Git
-
-└── LICENSE # Licença do projeto
-
-
----
-
-## 📊 Fontes de Dados
-
-- SUS – Sistema Único de Saúde  
-- DATASUS – Departamento de Informática do SUS  
-- Dados Abertos do Governo Federal  
-
----
-
-## 🔍 Possíveis Perguntas de Pesquisa
-
-- Quais regiões apresentam maior dificuldade de acesso aos serviços de saúde?  
-- Existe correlação entre indicadores socioeconômicos e a cobertura de saúde?  
-- Como evoluiu o acesso à saúde pública nos últimos anos nas diferentes regiões?  
-
----
-
-## 📌 Status do Projeto
-
-🟢 Em desenvolvimento
-
----
-
-## 📄 Licença
-
-Este projeto está licenciado sob os termos da MIT License.
+Documentação aperfeiçoada com assistência de IA para o portfólio de Roberto Cunha. Consultar a licença aplicável ao repositório e os termos de terceiros; este documento não concede direitos adicionais. A documentação anterior permanece no histórico do Git. Alegações e comandos históricos não foram verificados de forma independente.
